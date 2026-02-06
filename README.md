@@ -1,0 +1,22 @@
+# dotfiles
+
+個人用の開発環境設定（dotfiles）を管理するリポジトリです。  
+NeoVim（LazyVim）を中心に、再現性の高い開発環境を構築・維持することを目的としています。
+
+---
+
+## 特徴
+
+- NeoVim + LazyVim を中核とした設定
+- Git 管理による履歴・差分管理
+- シンボリックリンクによる安全な運用
+- 新しい環境でもすぐに同一環境を再現可能
+
+---
+
+## 構成
+
+```text
+dotfiles/
+├── nvim/        # NeoVim (LazyVim) 設定
+└── README.md
