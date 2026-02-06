@@ -1,0 +1,8 @@
+# Neovim
+nvim/.lazy/
+nvim/.cache/
+nvim/.local/
+nvim/plugin/packer_compiled.lua
+
+# OS
+.DS_Store
