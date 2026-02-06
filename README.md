@@ -20,3 +20,11 @@ NeoVim（LazyVim）を中心に、再現性の高い開発環境を構築・維�
 dotfiles/
 ├── nvim/        # NeoVim (LazyVim) 設定
 └── README.md
+```
+
+## License
+
+This repository is licensed under the MIT License.
+
+（本リポジトリは MIT License のもとで公開されています。
+個人利用・改変・再配布を含め、特に制約はありません。）
